@@ -1,0 +1,13 @@
+.container{
+    background-color: aqua;
+    height: 60px;
+}
+
+.row{
+    background-color: blueviolet;
+}
+
+.col-1,.col-12{
+    background-color: red;
+    border: 2px solid black;
+}
